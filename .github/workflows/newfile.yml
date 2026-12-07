@@ -1,0 +1,17 @@
+name: Basic GitHub Actions Test
+
+on: push
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Test Runner
+        run: echo "GitHub Actions is working!"
+
+      - name: Check Directory
+        run: pwd
+
+      - name: Check Files
+        run: ls -la
