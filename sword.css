@@ -1,0 +1,50 @@
+
+/* Main webpage styling */
+
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Main heading */
+h1 {
+    color: #1d4ed8;
+    font-size: 36px;
+}
+
+/* Subheading */
+h2 {
+    color: #333333;
+}
+
+/* Paragraph styling */
+p {
+    color: #555555;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* List styling */
+ul {
+    list-style-type: square;
+    display: inline-block;
+    text-align: left;
+}
+
+/* Button styling */
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #1e40af;
+}
