@@ -69,3 +69,20 @@ jobs:
       - name: Pipeline Completed
         if: success()
         run: echo "DevSecOps Pipeline Passed Successfully!"
+
+        
+def calculate_security_score(total_checks, passed_checks):
+    if total_checks <= 0:
+        raise ValueError("Total checks must be positive")
+
+    return (passed_checks / total_checks) * 100
+
+
+def main():
+    score = calculate_security_score(10, 9)
+    print(f"Security Score: {score}%")
+
+
+if __name__ == "__main__":
+    main()
+
