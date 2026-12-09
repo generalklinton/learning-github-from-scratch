@@ -69,3 +69,19 @@ jobs:
       - name: Pipeline Completed
         if: success()
         run: echo "DevSecOps Pipeline Passed Successfully!"
+
+import pytest
+from app import calculate_security_score
+
+
+def test_security_score():
+    assert calculate_security_score(10, 9) == 90.0
+
+
+def test_perfect_score():
+    assert calculate_security_score(10, 10) == 100.0
+
+
+def test_zero_checks():
+    with pytest.raises(ValueError):
+        calculate_security_score(0, 0)
